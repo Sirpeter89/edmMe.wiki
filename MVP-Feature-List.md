@@ -31,11 +31,11 @@
     
 ## 6. Purchasing tickets
 * A logged in user can view events and access the purchase tickets page of that event
-Bookmarking Events
+## 7. Bookmarking Events
 * A logged in user can view events and add them to their watchlist through a button click
 * A logged in user can view their watchlist/bookmarked events by accessing their watchlist page
 
-## 7. Bonus Features:
+## 8. Bonus Features:
 * Google Maps integration to view event locations and how close they are to users
 * Search feature to look up events of interest
 
