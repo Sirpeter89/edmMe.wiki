@@ -17,6 +17,7 @@ Events
 |-------------|-----------|---------|
 | id | integer|not null, primary key|
 |name| varchar|not null|
+|eventImg| varchar|not null|
 |date| datetime|not null|
 |description|text|not null|
 |userId|integer|not null|
