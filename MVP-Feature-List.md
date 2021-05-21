@@ -31,6 +31,8 @@
     
 ## 6. Purchasing tickets
 * A logged in user can view events and access the purchase tickets page of that event
+* A logged in user can view their purchased tickets
+
 ## 7. Bookmarking Events
 * A logged in user can view events and add them to their watchlist through a button click
 * A logged in user can view their watchlist/bookmarked events by accessing their watchlist page
