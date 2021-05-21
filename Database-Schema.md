@@ -66,6 +66,7 @@ BookmarkedEvent
 
 * userId references Users table
 
+![](https://github.com/Sirpeter89/edmMe/blob/master/dbImage.PNG)
 
 
 
