@@ -41,7 +41,7 @@ Tickets
 
 * eventId references Events table
 
-PurchasedTicket
+PurchasedTickets
 
 | column name | data type | details |
 |-------------|-----------|---------|
@@ -55,7 +55,7 @@ PurchasedTicket
 
 * userId references Users table
 
-BookmarkedEvent
+BookmarkedEvents
 
 | column name | data type | details |
 |-------------|-----------|---------|
