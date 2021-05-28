@@ -25,7 +25,6 @@
 ## 5. Posting tickets up for sale
 * A logged in user on their own event post can:
 * Add electronic copies of tickets they have for sale
-    * Specify the quantity they have for sale
     * Specify details of tickets
     * Upload images of their electronic tickets that are only viewable to users who have already purchased the tickets
     
